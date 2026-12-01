@@ -1,0 +1,1 @@
+{"name":"hatch-node-fixture","version":"1.0.0","scripts":{"start":"node server.js"},"dependencies":{"fixture-message":"file:packages/message"},"devDependencies":{"fixture-build":"file:packages/build"}}
